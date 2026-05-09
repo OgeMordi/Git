@@ -1,3 +1,4 @@
 This is a test note for git
 Making a new change in the file
 Added a repo on github and linked git to it today
+New change
