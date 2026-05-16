@@ -3,4 +3,8 @@ Making a new change in the file
 Added a repo on github and linked git to it today
 New change
 Everything's working fine
+<<<<<<< HEAD
 working from the master branch now
+=======
+working from the branch and added a new file
+>>>>>>> new-gitnotes
