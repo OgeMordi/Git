@@ -8,3 +8,4 @@ working from the master branch now
 =======
 working from the branch and added a new file
 >>>>>>> new-gitnotes
+added a newer branch
