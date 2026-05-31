@@ -1,2 +1,2 @@
-this text file belongs to the tech department(test)
- 
+this text file belongs to the tech department & marketing department(test)
+ drop necessary info and code here
